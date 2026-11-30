@@ -138,3 +138,7 @@ IOSDecryptHubTrollStore/
 
 - Web/MCP 服务 `0.0.0.0:8088` 无认证，仅限可信网络
 - 不得在代码/文档/Issue 中出现真实密钥或用户数据
+
+## 本仓记忆（开工先读）
+
+在本工作区（`X:/Project/github/DecryptHub-all`）开发时，开工前先读仓根 `MEMORY.md`（本机指针，指向工作区记忆仓库 `memory/repos/trollstore/MEMORY.md`）；本仓可复用结论写回该账本，不写进本文件。记忆读写规则见工作区 `.cursor/rules/agent-learning.mdc`。
