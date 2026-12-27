@@ -7,7 +7,7 @@
 
 IOSDecryptHub 是一个注入到 iOS App 进程中的运行时分析 dylib，可捕获加解密、文件、网络、Keychain 与动态加载行为，并提供 Web 面板、脱壳和 MCP 分析能力。
 
-完整能力与效果演示请访问：[ios.decrypthub.com](https://ios.decrypthub.com/)
+完整能力与效果演示请访问：[ios.decrypthub.com](https://ios.decrypthub.com/) · Telegram 交流群：[t.me/decrypthubteam](https://t.me/decrypthubteam)
 
 ## 两个独立项目
 
@@ -101,7 +101,7 @@ idh mcp
 - 注入、重签和脱壳能力受设备环境及目标 App 保护机制影响。
 - 请勿将捕获到的 Key、口令、明文或其他敏感数据提交到公开 Issue。
 
-遇到问题可在 [GitHub Issues](https://github.com/decrypthub/IOSDecryptHubTrollStore/issues/new/choose) 反馈。
+遇到问题可在 [GitHub Issues](https://github.com/decrypthub/IOSDecryptHubTrollStore/issues/new/choose) 反馈，或加入 [Telegram 交流群](https://t.me/decrypthubteam) 讨论。
 
 ## 协议
 

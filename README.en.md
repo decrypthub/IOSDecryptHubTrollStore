@@ -6,7 +6,7 @@
 
 IOSDecryptHub is a runtime-analysis dylib injected into iOS app processes. It captures cryptography, file, network, Keychain and dynamic-loading behavior, and ships a web panel, decryption (dumping) and MCP analysis capabilities.
 
-For the full feature set and a live demo, visit: [ios.decrypthub.com](https://ios.decrypthub.com/)
+For the full feature set and a live demo, visit: [ios.decrypthub.com](https://ios.decrypthub.com/) · Telegram Group: [t.me/decrypthubteam](https://t.me/decrypthubteam)
 
 Current independent maintenance release: **v1.27.6**, aligned with the organization’s official v1 source. TrollStore capabilities remain unchanged. [Download v1.27.6](https://github.com/decrypthub/IOSDecryptHubTrollStore/releases/tag/v1.27.6).
 
@@ -102,7 +102,7 @@ Complete deb builds, installation and APT updates belong to [IOSDecryptHub](http
 - Injection, re-signing and decryption capabilities depend on the device environment and the target app's protections.
 - Do not post captured keys, passwords, plaintext or other sensitive data to public issues.
 
-Report problems via [GitHub Issues](https://github.com/decrypthub/IOSDecryptHubTrollStore/issues/new/choose).
+Report problems via [GitHub Issues](https://github.com/decrypthub/IOSDecryptHubTrollStore/issues/new/choose), or join the [Telegram Group](https://t.me/decrypthubteam).
 
 ## License
 
