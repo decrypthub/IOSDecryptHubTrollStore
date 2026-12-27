@@ -4,6 +4,11 @@
   <b>中文</b> | <a href="./README.en.md">English</a>
 </div>
 
+> [!WARNING]
+> **本项目已归档，不再维护（Archived / Unmaintained）。**
+>
+> 巨魔版 `IOSDecryptHubTrollStore` 已停止更新与问题修复，仓库保留为只读历史归档（最终版本 `v1.27.6`）。请使用持续维护的越狱主线版本 **[IOSDecryptHub (IDH)](https://github.com/decrypthub/IOSDecryptHub)**，交流与动态可加入 [Telegram 交流群](https://t.me/decrypthubteam)。
+
 
 IOSDecryptHub 是一个注入到 iOS App 进程中的运行时分析 dylib，可捕获加解密、文件、网络、Keychain 与动态加载行为，并提供 Web 面板、脱壳和 MCP 分析能力。
 
@@ -11,7 +16,7 @@ IOSDecryptHub 是一个注入到 iOS App 进程中的运行时分析 dylib，可
 
 ## 两个独立项目
 
-本仓库维护 **巨魔版（TrollStore）**，能力基本定型，重点维护兼容性、稳定性和现有注入 / Web / MCP 使用方式。
+本仓库为历史 **巨魔版（TrollStore）**，现已**归档并停止维护**，仅保留历史源码与 Release（`v1.27.6`）供查阅。
 
 越狱版位于独立主仓 [IOSDecryptHub](https://github.com/decrypthub/IOSDecryptHub)（当前 **v2.0.5**），已交付手机常驻守护程序 `idhjd`、原生 Manager UI、轻量注入 Loader、Agent（含 Inline Hook / QBDI Trace / 运行时分析）完整 `.deb` 整包与签名 APT 源，并将配套 `idh` CLI / MCP 网关一并维护在主仓 `cli/` 目录。
 
@@ -19,7 +24,7 @@ IOSDecryptHub 是一个注入到 iOS App 进程中的运行时分析 dylib，可
 
 ## 获取 dylib
 
-当前独立维护版本为 **v1.27.6**，已对齐组织正式 v1 源码。本轮为基线与发布入口维护，保持现有巨魔能力；旧 Release 保留用于追溯。
+最终归档版本为 **v1.27.6**，已对齐组织正式 v1 源码；历史 Release 保留用于追溯。
 
 从 [官网首页](https://ios.decrypthub.com/) 或 [GitHub Releases](https://github.com/decrypthub/IOSDecryptHubTrollStore/releases/tag/v1.27.6) 下载 `decrypt_helper.dylib`，或自行编译：
 
@@ -101,7 +106,7 @@ idh mcp
 - 注入、重签和脱壳能力受设备环境及目标 App 保护机制影响。
 - 请勿将捕获到的 Key、口令、明文或其他敏感数据提交到公开 Issue。
 
-遇到问题可在 [GitHub Issues](https://github.com/decrypthub/IOSDecryptHubTrollStore/issues/new/choose) 反馈，或加入 [Telegram 交流群](https://t.me/decrypthubteam) 讨论。
+本仓库已归档并关闭 Issue；如需持续维护的 iOS 运行时分析能力，请前往 [IOSDecryptHub](https://github.com/decrypthub/IOSDecryptHub) 或加入 [Telegram 交流群](https://t.me/decrypthubteam) 讨论。
 
 ## 协议
 

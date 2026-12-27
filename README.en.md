@@ -4,15 +4,20 @@
   <a href="./README.md">中文</a> | <b>English</b>
 </div>
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> The TrollStore edition (`IOSDecryptHubTrollStore`) will no longer receive updates or bug fixes; this repository remains read-only for historical reference (final release `v1.27.6`). For active iOS runtime analysis development, please use the Jailbreak edition **[IOSDecryptHub (IDH)](https://github.com/decrypthub/IOSDecryptHub)** or join the [Telegram Group](https://t.me/decrypthubteam).
+
 IOSDecryptHub is a runtime-analysis dylib injected into iOS app processes. It captures cryptography, file, network, Keychain and dynamic-loading behavior, and ships a web panel, decryption (dumping) and MCP analysis capabilities.
 
 For the full feature set and a live demo, visit: [ios.decrypthub.com](https://ios.decrypthub.com/) · Telegram Group: [t.me/decrypthubteam](https://t.me/decrypthubteam)
 
-Current independent maintenance release: **v1.27.6**, aligned with the organization’s official v1 source. TrollStore capabilities remain unchanged. [Download v1.27.6](https://github.com/decrypthub/IOSDecryptHubTrollStore/releases/tag/v1.27.6).
+Final archived release: **v1.27.6**, aligned with the organization’s official v1 source (read-only historical archive). [Download v1.27.6](https://github.com/decrypthub/IOSDecryptHubTrollStore/releases/tag/v1.27.6).
 
 ## Separate Projects
 
-This repository maintains the largely settled **TrollStore edition**, focusing on compatibility, stability and its existing injection / web / MCP workflows.
+This repository hosted the **TrollStore edition** and is now **archived and unmaintained**, kept read-only for historical reference (final release `v1.27.6`).
 
 The Jailbreak edition lives in the independent [IOSDecryptHub](https://github.com/decrypthub/IOSDecryptHub) repository (currently **v2.0.5**), shipping complete Rootless / RootHide `.deb` packages (persistent `idhjd` daemon, native Manager UI, lightweight Loader, and Agent with Inline Hook / QBDI Trace) via the signed APT repository, alongside the `idh` CLI / MCP gateway in `cli/`.
 
@@ -102,7 +107,7 @@ Complete deb builds, installation and APT updates belong to [IOSDecryptHub](http
 - Injection, re-signing and decryption capabilities depend on the device environment and the target app's protections.
 - Do not post captured keys, passwords, plaintext or other sensitive data to public issues.
 
-Report problems via [GitHub Issues](https://github.com/decrypthub/IOSDecryptHubTrollStore/issues/new/choose), or join the [Telegram Group](https://t.me/decrypthubteam).
+This repository is archived with issues disabled. For active development and support, visit [IOSDecryptHub](https://github.com/decrypthub/IOSDecryptHub) or join the [Telegram Group](https://t.me/decrypthubteam).
 
 ## License
 
